@@ -1,8 +1,8 @@
-﻿# Open Tank SDK (OTK)
+﻿# Open TankPro SDK (OTK)
 
 ## About This Repository
 
-Open Tank SDK contains minimal hardware bring-up notes and a bare-metal Hello World starting point for custom firmware on the **M-VAVE Tank Pro** (Jieli AC792N / WL83). I’m sharing it as-is to help others explore the hardware and build their own projects.
+Open TankPro SDK contains minimal hardware bring-up notes and a bare-metal Hello World starting point for custom firmware on the **M-VAVE Tank Pro** (Jieli AC792N / WL83). I’m sharing it as-is to help others explore the hardware and build their own projects.
 
 ## Scope and Support
 
@@ -98,7 +98,7 @@ Optional environment variables:
 ## Note on USB VID:PID
 
 `src/otk_usb_midi.c` uses the shared `pid.codes` test ID (`0x1209:0x0001`). If you distribute a product or
-firmware built on Open Tank SDK, obtain and set your own USB VID:PID.
+firmware built on Open TankPro SDK, obtain and set your own USB VID:PID.
 
 ## Documentation & contributing
 
@@ -112,12 +112,12 @@ firmware built on Open Tank SDK, obtain and set your own USB VID:PID.
 
 ## License and attribution
 
-Copyright © 2026 [28spawn](https://github.com/28spawn) and Open Tank SDK contributors.
+Copyright © 2026 [28spawn](https://github.com/28spawn) and Open TankPro SDK contributors.
 
-Open Tank SDK is licensed under the **GNU General Public License, version 3 only** (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full text.
+Open TankPro SDK is licensed under the **GNU General Public License, version 3 only** (`GPL-3.0-only`). See [LICENSE](LICENSE) for the full text.
 
 The startup, LCD, audio, and USB-MIDI drivers build on earlier work by the Tank Pro bare-metal firmware contributors. That work documented the pedal's board-specific setup and used Jieli WL83 register definitions as a reference for audio bring-up. See the [Jieli AC792 SDK](https://gitee.com/Jieli-Tech/fw-AC792_SDK/blob/ecedfc3f5909aeade281e43d29f03d95bc5d158c/LICENSE) and the [USB-IF MIDI 1.0 specification](https://www.usb.org/sites/default/files/midi10.pdf).
 
-28spawn, the copyright holder of the earlier Tank Pro firmware, has authorized the portions reused in Open Tank SDK for release under GPL-3.0-only. This authorization applies to the reused code included in this SDK.
+28spawn, the copyright holder of the earlier Tank Pro firmware, has authorized the portions reused in Open TankPro SDK for release under GPL-3.0-only. This authorization applies to the reused code included in this SDK.
 
 M-VAVE Tank Pro and Jieli are identified for hardware compatibility. The Jieli toolchain and user-supplied firmware are separate from the SDK and retain their own terms.

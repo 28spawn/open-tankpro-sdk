@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: pi32v2 reset entry for the Tank Pro (AC792N / WL83).
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: pi32v2 reset entry for the Tank Pro (AC792N / WL83).
  * Derived from research on the Tank Pro v40 boot sequence. */
 
 #ifndef OTK_BUILD_ID_ASM

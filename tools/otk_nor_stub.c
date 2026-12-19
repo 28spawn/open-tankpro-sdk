@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: tiny SRAM SPI0 NOR reader/writer stub loaded by otk.py under WL83 UBOOT1.00.
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: tiny SRAM SPI0 NOR reader/writer stub loaded by otk.py under WL83 UBOOT1.00.
  *
  * Linked at 0x00110000 (max 0xF00 bytes). Control block at 0x00110F00, data buffer at 0x00111000.
  * Modes:

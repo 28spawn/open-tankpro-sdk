@@ -1,7 +1,7 @@
 ﻿#!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-only
-# SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors
-"""otk.py - Open Tank SDK build / pack / backup / flash / restore tool for the M-VAVE Tank Pro.
+# SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors
+"""otk.py - Open TankPro SDK build / pack / backup / flash / restore tool for the M-VAVE Tank Pro.
 
   python tools/otk.py doctor
   python tools/otk.py backup [--out DIR]                     # full 8 MiB SPI0 NOR backup over USB (UBOOT, Admin)
@@ -426,7 +426,7 @@ def main() -> int:
     rp.add_argument("--wait", type=float, default=20.0, help="seconds to wait for WL83 UBOOT1.00")
 
     bp = sub.add_parser("backup", help="dump full 8 MiB SPI0 NOR flash + SHA-256 manifest over USB (Admin)")
-    bp.add_argument("--out", type=Path, help="output directory (default: open-tank-sdk/backups/tank-pro-<timestamp>)")
+    bp.add_argument("--out", type=Path, help="output directory (default: SDK folder/backups/tank-pro-<timestamp>)")
     bp.add_argument("--wait", type=float, default=20.0, help="seconds to wait for WL83 UBOOT1.00")
 
     fp = sub.add_parser("flash-file", help="flash an original .fwsc, .prct, full backup .bin, or bare app.bin (Admin)")

@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: stereo 24-bit I2S audio via JL_ALNK0 with ping-pong DMA and a per-block interrupt. */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: stereo 24-bit I2S audio via JL_ALNK0 with ping-pong DMA and a per-block interrupt. */
 #include "otk_priv.h"
 #include "otk_audio.h"
 

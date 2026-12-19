@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: 5x5 key matrix, the 4 rotary encoders that share it, and the recovery combo. */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: 5x5 key matrix, the 4 rotary encoders that share it, and the recovery combo. */
 #include "otk_priv.h"
 
 /* Bits of the raw 25-bit matrix word that are plain switches (encoder phases excluded). */

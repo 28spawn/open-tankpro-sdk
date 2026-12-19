@@ -1,7 +1,7 @@
 ﻿/* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
 /*
- * Open Tank SDK (OTK) - public API.
+ * Open TankPro SDK (OTK) - public API.
  *
  * Target: M-VAVE Tank Pro (Jieli AC792N / WL83, pi32v2 @ 360 MHz, 320x240 ST7789V LCD).
  * Scope : boot, timing, display, footswitch/button matrix, recovery. Nothing else.

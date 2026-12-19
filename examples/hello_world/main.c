@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK example: Hello World + everything on one screen.
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK example: Hello World + everything on one screen.
  *
  *   Controls   PARA (encoder 0) = output gain.  K1, K2, K3 = encoders 1..3.  MASTER = analog knob.
  *   LEDs       Each button lights its own LED while held. Footswitches go white while held.
@@ -70,7 +70,7 @@ int main(void) {
 
     otk_clear(bg);
     otk_text((int)(OTK_LCD_W - (unsigned)otk_text_width("HELLO WORLD", 3)) / 2, 2, "HELLO WORLD", OTK_CYAN, bg, 3);
-    otk_text(40, 27, "OPEN TANK SDK ON TANK PRO", OTK_WHITE, bg, 1);
+    otk_text(40, 27, "OPEN TANKPRO SDK ON TANK PRO", OTK_WHITE, bg, 1);
     otk_present();
 
     otk_usb_midi_init();

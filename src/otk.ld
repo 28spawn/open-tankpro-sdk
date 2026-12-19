@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK linker script: Tank Pro (AC792N / WL83).
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK linker script: Tank Pro (AC792N / WL83).
  *
  *   XIP   0x18000120  code + rodata + the load image of .data, executed in place from SPI NOR
  *   SRAM  0x00100000  .data/.bss and the stacks (top 0x11E000 and above is reserved, see below)

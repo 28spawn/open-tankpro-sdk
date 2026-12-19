@@ -1,7 +1,7 @@
 ﻿/* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
 /*
- * Open Tank SDK - USB-MIDI device.
+ * Open TankPro SDK - USB-MIDI device.
  *
  * The pedal appears on its USB-C port as a class-compliant USB-MIDI 1.0 device (1 input + 1 output port, no
  * driver needed on Windows/macOS/Linux). The module is polling-based: it makes progress when

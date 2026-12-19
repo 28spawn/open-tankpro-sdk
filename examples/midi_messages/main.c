@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK example: USB-MIDI messages.
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK example: USB-MIDI messages.
  *
  * Demonstrates sending and receiving the main MIDI message types over USB-C ("Tank Pro MIDI"):
  *   FS1       Note On / Off  (channel 1, note 60 / C4, velocity 100)

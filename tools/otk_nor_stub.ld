@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
 MEMORY {
     SRAM (rwx) : ORIGIN = 0x00110000, LENGTH = 0x00000F00
 }

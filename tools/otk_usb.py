@@ -1,9 +1,9 @@
 # SPDX-License-Identifier: GPL-3.0-only
-# SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors
+# SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors
 """Clean-room USB-MIDI recovery reboot helper (Windows winmm) for the M-VAVE Tank Pro.
 
 Sends the standard SysEx command  F0 22 24 35 7D F7  which both the stock firmware and
-Open Tank SDK USB-MIDI apps recognise to detach cleanly and reboot into WL83 UBOOT1.00.
+Open TankPro SDK USB-MIDI apps recognise to detach cleanly and reboot into WL83 UBOOT1.00.
 """
 from __future__ import annotations
 

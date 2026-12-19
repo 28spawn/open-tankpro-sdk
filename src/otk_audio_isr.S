@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: interrupt glue for the audio stream (and the global interrupt enable switch). */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: interrupt glue for the audio stream (and the global interrupt enable switch). */
 
     .section .text.isr_audio, "ax", @progbits
     .global otk_audio_isr

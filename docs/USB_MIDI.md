@@ -32,7 +32,7 @@ firmware does; enumeration has not been observed on a host yet. Please report wh
 
 A polled, full-speed, class-compliant USB-MIDI 1.0 device: one bulk-OUT and one bulk-IN endpoint (EP1, 64 bytes), one
 virtual cable. No audio, mass-storage or vendor protocols. VID:PID `0x1209:0x0001` (pid.codes shared test ID â€” replace
-with your own for anything you distribute), strings "Open Tank SDK" / "Tank Pro MIDI".
+with your own for anything you distribute), strings "Open TankPro SDK" / "Tank Pro MIDI".
 
 `otk_update()` calls `otk_usb_midi_poll()` once `otk_usb_midi_init()` ran. During enumeration the host expects EP0
 answers within tens of ms, so keep the main loop turning.

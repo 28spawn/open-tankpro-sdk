@@ -1,7 +1,7 @@
 ﻿/* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
 /*
- * Open Tank SDK - audio I/O.
+ * Open TankPro SDK - audio I/O.
  *
  * The Tank Pro has an external stereo codec on I2S; the SoC is the I2S master. Guitar INPUT enters the codec
  * ADC, the XLR/headphone OUTPUT leaves the codec DAC. This module streams 64-frame stereo blocks at 44.1 kHz

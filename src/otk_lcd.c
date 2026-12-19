@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: ST7789V 320x240 RGB565 panel on the JL_PAP 8-bit 8080 bus.
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: ST7789V 320x240 RGB565 panel on the JL_PAP 8-bit 8080 bus.
  * Register addresses and the init sequence come from Tank Pro v40 hardware research. */
 #include "otk_priv.h"
 

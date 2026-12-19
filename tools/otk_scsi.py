@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-only
-# SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors
+# SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors
 """Standalone Windows USB-SCSI transport for JieLi WL83 UBOOT1.00.
 
 Communicates directly with the pedal's built-in USB bootloader via IOCTL_SCSI_PASS_THROUGH_DIRECT.

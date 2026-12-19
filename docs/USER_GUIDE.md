@@ -1,9 +1,9 @@
-# Open Tank SDK — Step-by-Step User Guide
+# Open TankPro SDK — Step-by-Step User Guide
 
 This guide walks you from a fresh checkout to backing up your **M-VAVE Tank Pro**, building and flashing the
 two examples, verifying hardware, writing your own app, and restoring stock firmware safely.
 
-> **Before you start:** Open Tank SDK is unofficial and hardware-unverified (pre-v0.1). Always take a full
+> **Before you start:** Open TankPro SDK is unofficial and hardware-unverified (pre-v0.1). Always take a full
 > **8 MiB backup** before flashing anything custom, and start audio tests with your amp or headphones turned down.
 
 ---
@@ -28,7 +28,7 @@ two examples, verifying hardware, writing your own app, and restoring stock firm
 
 ## Step 2 — Check your environment (`doctor`)
 
-Open PowerShell inside the `open-tank-sdk` folder and run:
+Open PowerShell inside the `open-tankpro-sdk` folder and run:
 
 ```powershell
 python tools/otk.py doctor
@@ -41,7 +41,7 @@ or set `$env:OTK_BASE_FW`.
 
 ## Step 3 — Back up your pedal first (Administrator)
 
-Open **PowerShell as Administrator**, `cd` into `open-tank-sdk`, and run:
+Open **PowerShell as Administrator**, `cd` into `open-tankpro-sdk`, and run:
 
 ```powershell
 python tools/otk.py backup

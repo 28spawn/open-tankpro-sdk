@@ -1,9 +1,9 @@
 # SPDX-License-Identifier: GPL-3.0-only
-# SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors
+# SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors
 """Clean-room FWSC / PRCT container helpers for the M-VAVE Tank Pro (AC792N / WL83).
 
 Implements only the documented container framing, CRC-16/XMODEM, JieLi LFSR stream cipher,
-and PRCT app-directory packing needed by Open Tank SDK. No vendor firmware is bundled here;
+and PRCT app-directory packing needed by Open TankPro SDK. No vendor firmware is bundled here;
 callers supply their own stock `.fwsc`, `.prct`, or full 8 MiB flash dump.
 """
 from __future__ import annotations

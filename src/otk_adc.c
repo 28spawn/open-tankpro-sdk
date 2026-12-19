@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: analog inputs on the 10-bit SARADC (MASTER knob, EXP pedal jack, one spare input). */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: analog inputs on the 10-bit SARADC (MASTER knob, EXP pedal jack, one spare input). */
 #include "otk_priv.h"
 
 #define PORTD_PU0 REG32(0x00FC7414u)

@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: start-up, timing, recovery. */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: start-up, timing, recovery. */
 #include "otk_priv.h"
 
 #ifndef OTK_BUILD_ID

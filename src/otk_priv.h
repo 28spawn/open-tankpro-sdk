@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: private hardware definitions shared by the OTK sources. */
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: private hardware definitions shared by the OTK sources. */
 #ifndef OTK_PRIV_H
 #define OTK_PRIV_H
 

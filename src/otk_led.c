@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: LEDs.
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: LEDs.
  *   - 12 RGB WS2812-style LEDs on PA7 (3 per footswitch) driven by the LEDC0 peripheral with DMA.
  *   - 12 single-colour button LEDs behind the two 74HC595 shift registers (active low).
  */

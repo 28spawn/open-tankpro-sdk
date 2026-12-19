@@ -1,6 +1,6 @@
 ﻿/* SPDX-License-Identifier: GPL-3.0-only */
-/* SPDX-FileCopyrightText: 2026 28spawn (Open Tank SDK) and contributors */
-/* Open Tank SDK: polled full-speed USB-MIDI device on the AC792N USB controller
+/* SPDX-FileCopyrightText: 2026 28spawn (Open TankPro SDK) and contributors */
+/* Open TankPro SDK: polled full-speed USB-MIDI device on the AC792N USB controller
  * (Mentor-style core at 0x00FD1000 with a Jieli wrapper at 0x00FD2000 that DMAs endpoint 1 buffers). */
 #include "otk_priv.h"
 #include "otk_usb_midi.h"
@@ -64,7 +64,7 @@ static const uint8_t DESC_CFG[101] = {
 };
 
 static const uint8_t STR0[] = { 4, 3, 0x09, 0x04 };
-static const uint8_t STR1[] = { 28, 3, 'O',0,'p',0,'e',0,'n',0,' ',0,'T',0,'a',0,'n',0,'k',0,' ',0,'S',0,'D',0,'K',0 };
+static const uint8_t STR1[] = { 34, 3, 'O',0,'p',0,'e',0,'n',0,' ',0,'T',0,'a',0,'n',0,'k',0,'P',0,'r',0,'o',0,' ',0,'S',0,'D',0,'K',0 };
 static const uint8_t STR2[] = { 26, 3, 'T',0,'a',0,'n',0,'k',0,' ',0,'P',0,'r',0,'o',0,' ',0,'M',0,'I',0,'D',0,'I',0 };
 
 /* ---- state ---- */

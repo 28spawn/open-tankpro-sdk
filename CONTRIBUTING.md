@@ -1,4 +1,4 @@
-# Contributing to Open Tank SDK
+# Contributing to Open TankPro SDK
 
 Thank you for helping make bare-metal development on the M-VAVE Tank Pro open and approachable.
 
