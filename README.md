@@ -20,7 +20,7 @@ I don’t have the bandwidth to provide technical support, troubleshoot builds, 
 
 Use the SDK at your own risk. Back up your pedal’s stock flash before experimenting, and have fun hacking.
 
-> **Status: pre-v0.1.** Both examples build and pack. Hardware validation is pending. Before flashing, make a full backup of your pedal and turn down the audio output for initial tests.
+> **Hardware verification:** Flashing an Open TankPro SDK build, USB-MIDI recovery into `WL83 UBOOT1.00`, and restoring the original firmware from a user-created backup have all been verified on a real Tank Pro. Both examples build and pack. Audio and other hardware features still need verification. Back up your pedal before experimenting and turn down the audio output for initial tests.
 
 > **Unofficial community project.** Open TankPro SDK has no affiliation with M-VAVE and is neither sponsored nor endorsed by M-VAVE. The source distribution contains SDK code and documentation. Each user supplies a base image from their own Tank Pro for packing and keeps their backup and packed images private.
 
