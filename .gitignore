@@ -1,0 +1,9 @@
+# Local firmware and generated files
+backups/
+build/
+*.fwsc
+*.prct
+*.bin
+*.elf
+*.o
+__pycache__/
