@@ -17,5 +17,5 @@
   USB-SCSI transport, and SRAM SPI0 NOR reader/writer stub — zero external workspace dependencies.
 - `tools/otk.py` CLI: `doctor`, `build`, `flash`, `flash-file` (`.fwsc`, `.prct`, full dump, `app.bin`),
   `backup`, `restore`, `recover`; finds the toolchain through the environment, PATH, or known install locations.
-- Docs: `README.md`, `CONTRIBUTING.md`, `docs/ARCHITECTURE.md`, `docs/HARDWARE.md`, `docs/AUDIO.md`,
+- Docs: `README.md`, `docs/ARCHITECTURE.md`, `docs/HARDWARE.md`, `docs/AUDIO.md`,
   `docs/USB_MIDI.md`, GPLv3 `LICENSE`.

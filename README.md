@@ -100,14 +100,13 @@ Optional environment variables:
 `src/otk_usb_midi.c` uses the shared `pid.codes` test ID (`0x1209:0x0001`). If you distribute a product or
 firmware built on Open TankPro SDK, obtain and set your own USB VID:PID.
 
-## Documentation & contributing
+## Documentation
 
 - [docs/USER_GUIDE.md](docs/USER_GUIDE.md) — step-by-step setup, backup, flashing, testing, and restore guide
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — boot flow, memory map, PRCT layout
 - [docs/HARDWARE.md](docs/HARDWARE.md) — register addresses, pinout, key/encoder/LED maps
 - [docs/AUDIO.md](docs/AUDIO.md) — I2S signal path, clock recipes, latency
 - [docs/USB_MIDI.md](docs/USB_MIDI.md) — descriptors, enumeration, remote recovery
-- [CONTRIBUTING.md](CONTRIBUTING.md) — how to help verify hardware maps and contribute
 - [CHANGELOG.md](CHANGELOG.md) — release history
 
 ## License and attribution
