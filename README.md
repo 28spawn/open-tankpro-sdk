@@ -22,7 +22,7 @@ Use the SDK at your own risk. Back up your pedal’s stock flash before experime
 
 > **Status: pre-v0.1.** Both examples build and pack. Hardware validation is pending. Before flashing, make a full backup of your pedal and turn down the audio output for initial tests.
 
-> **Unofficial community project.** The source distribution contains SDK code and documentation. Each user supplies a base image from their own Tank Pro for packing and keeps their backup and packed images private.
+> **Unofficial community project.** Open TankPro SDK has no affiliation with M-VAVE and is neither sponsored nor endorsed by M-VAVE. The source distribution contains SDK code and documentation. Each user supplies a base image from their own Tank Pro for packing and keeps their backup and packed images private.
 
 ## Hello World
 
